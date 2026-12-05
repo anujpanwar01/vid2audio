@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Vid2Audio" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F8FAFF</item>
+        <item name="android:navigationBarColor">#F8FAFF</item>
+    </style>
+</resources>
